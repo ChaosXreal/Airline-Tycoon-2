@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Airline Tycoon 2">
 <meta name="twitter:description" content="Start with one small plane and grow your airline across the whole world. Releasing December 6 at 2:00 PM EST.">
 <meta name="twitter:image" content="https://chaosxreal.github.io/Airline-Tycoon-2/og-image.png">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2346a8ff'/%3E%3Cpath d='M58 32 L42 28 L24 8 L14 8 L26 28 L10 28 L6 20 L2 20 L6 32 L2 44 L6 44 L10 36 L26 36 L14 56 L24 56 L42 36Z' fill='white' stroke='%2314182b' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-90 -93 180 180'%3E%3Crect x='-90' y='-93' width='180' height='180' rx='36' fill='%230b0b0d'/%3E%3Cg stroke='%230b0b0d' stroke-width='4' stroke-linejoin='round'%3E%3Cpath d='M-52 -8 L-76 -42 L-58 -42 L-26 -14Z' fill='%23ffc517'/%3E%3Cpath d='M-62 -2 C-62 -14 -42 -17 -10 -17 L38 -17 C62 -15 78 -7 78 0 C78 7 62 13 38 13 L-40 13 C-56 13 -62 6 -62 -2Z' fill='white'/%3E%3Cpath d='M-54 6 L66 6' stroke='%23ffc517' stroke-width='6' fill='none'/%3E%3Cpath d='M52 -12 L66 -9 L62 -3 L50 -3Z' fill='%230b0b0d'/%3E%3Crect x='-2' y='15' width='36' height='15' rx='7' fill='white'/%3E%3Cpath d='M-4 8 L-38 36 L-20 36 L28 10Z' fill='white'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -112,8 +112,8 @@ h2{font-size:clamp(2.4rem,5.5vw,3.6rem);margin-bottom:12px}
 .vcd .cdrow b{font-size:clamp(1.7rem,6vw,2.3rem)}
 .vnow{display:none;margin:0 0 16px;font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;font-size:1.9rem;color:var(--acc)}
 @media (max-width:640px){.vcontent{grid-template-columns:1fr;grid-template-areas:"logo" "qr" "links";justify-items:center;text-align:center;padding:24px}.rv{grid-template-columns:1fr}.score{flex-direction:row;gap:14px;padding:18px}.score svg{width:34px;height:34px}.score b{font-size:2.4rem}.score span{display:none}.rtext{padding:22px}}
-.demo{position:relative;width:100%;aspect-ratio:16 / 10;min-height:520px;max-height:85vh;background:#060a12;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-@media (max-width:700px){.demo{aspect-ratio:auto;height:80vh;min-height:520px}}
+.demo{position:relative;width:min(100%,800px,92vh);aspect-ratio:1/1;background:#060a12;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+@media (max-width:700px){.demo{width:100%;aspect-ratio:auto;height:80vh;min-height:520px}}
 .demo iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#060a12}
 .demo iframe[hidden],.launch[hidden],.ghost[hidden]{display:none}
 .launch{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;border:0;background:#060a12;cursor:pointer}
@@ -130,7 +130,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mute);fo
 .lbbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px}
 #lbcap{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;font-size:1.6rem}
 .lbbtns{display:flex;gap:8px;flex-wrap:wrap}
-.lbbtns button{min-width:44px;height:44px;padding:0 14px;border:1px solid rgba(255,255,255,.35);border-radius:10px;background:transparent;color:#fff;font:600 1rem Inter,system-ui,sans-serif;cursor:pointer}
+.lbbtns button{min-width:44px;height:44px;padding:0 14px;border:1px solid rgba(255,255,255,.35);border-radius:10px;background:transparent;color:#fff;font:600 1rem Inter,sans-serif;cursor:pointer}
 .lbbtns button:hover{background:#fff;color:#0b0b0d}
 .lbst{flex:1;min-height:0;overflow:hidden;touch-action:none;cursor:grab;position:relative}
 .lbst img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;transform-origin:center;will-change:transform}
