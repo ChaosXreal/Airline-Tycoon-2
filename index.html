@@ -112,8 +112,8 @@ h2{font-size:clamp(2.4rem,5.5vw,3.6rem);margin-bottom:12px}
 .vcd .cdrow b{font-size:clamp(1.7rem,6vw,2.3rem)}
 .vnow{display:none;margin:0 0 16px;font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;font-size:1.9rem;color:var(--acc)}
 @media (max-width:640px){.vcontent{grid-template-columns:1fr;grid-template-areas:"logo" "qr" "links";justify-items:center;text-align:center;padding:24px}.rv{grid-template-columns:1fr}.score{flex-direction:row;gap:14px;padding:18px}.score svg{width:34px;height:34px}.score b{font-size:2.4rem}.score span{display:none}.rtext{padding:22px}}
-.demo{position:relative;width:min(100%,800px,92vh);aspect-ratio:1/1;background:#060a12;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-@media (max-width:700px){.demo{width:100%;aspect-ratio:auto;height:80vh;min-height:520px}}
+.demo{position:relative;width:min(1240px,calc(100vw - 72px));height:clamp(560px,80vh,760px);margin-left:calc(50% - min(620px,(100vw - 72px)/2));background:#060a12;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+@media (max-width:700px){.demo{width:100%;margin-left:0;height:80vh;min-height:520px}}
 .demo iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#060a12}
 .demo iframe[hidden],.launch[hidden],.ghost[hidden]{display:none}
 .launch{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;border:0;background:#060a12;cursor:pointer}
@@ -123,6 +123,9 @@ h2{font-size:clamp(2.4rem,5.5vw,3.6rem);margin-bottom:12px}
 .demobar{margin:14px 0 0}
 .ghost{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:10px 16px;font:600 .95rem Inter,system-ui,sans-serif;cursor:pointer}
 .ghost:hover{border-color:var(--acc)}
+.gcard{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:28px 32px}
+.gcard b{display:block;font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;font-size:1.9rem;line-height:1.1;margin-bottom:6px}
+.gcard span{color:var(--mute);max-width:32em;display:block}
 footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mute);font-size:.95rem}
 .by{margin-bottom:10px;color:var(--ink)}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(5,5,8,.95);display:flex;flex-direction:column;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);color:#fff}
@@ -240,6 +243,12 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--mute);fo
 </div>
 </div></section>
 
+<section id="guide"><div class="wrap">
+<h2>Full guide</h2>
+<p class="sub">A complete manual for Airline Tycoon 2, from your first flight to running a global airline.</p>
+<div class="gcard"><div><b>Airline Tycoon 2: The Complete Guide</b><span id="gnote">It opens at release time, December 6 at 2:00 PM EST. Until then, the guide stays locked.</span></div><a class="vbtn" href="https://chaosxreal.github.io/Airline-Tycoon-2-Full-Guide/" target="_blank" rel="noopener">Open the guide</a></div>
+</div></section>
+
 <section class="alt" id="playtest"><div class="wrap"><h2>Get your Early Boarding Pass</h2><p class="sub">Want a chance to review and rate Airline Tycoon 2 before everyone else? Apply to be an early reviewer.</p><a class="join" href="https://forms.gle/Yms5Nj5XMGRyVLUKA" target="_blank" rel="noopener">Apply now</a><p class="note">Opens a Google Form. It's an application, so not everyone gets picked. Chosen people will be messaged on Discord.</p></div></section>
 
 <footer><div class="wrap"><div class="by">Made by: <b>choas_real</b> (Discord)</div>Airline Tycoon 2 is an independent game, and some details may change. Aircraft names belong to their makers.</div></footer>
@@ -325,6 +334,9 @@ if(document.fullscreenEnabled)fs.hidden=false;
 });
 fs.addEventListener("click",function(){if(f.requestFullscreen)f.requestFullscreen()});
 })();
+</script>
+<script>
+(function(){var n=document.getElementById("gnote");if(n&&Date.now()>=Date.UTC(2026,11,6,19,0,0))n.textContent="The guide is open now. Happy flying!"})();
 </script>
 </body>
 </html>
